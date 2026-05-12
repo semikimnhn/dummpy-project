@@ -1,0 +1,9 @@
+[project]
+name = "dummy-py313-pyproject"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"

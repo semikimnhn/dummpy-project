@@ -1,0 +1,12 @@
+[tool.poetry]
+name = "dummy-py313-poetry"
+version = "0.1.0"
+description = "PR-c poetry path verification"
+authors = ["AppPaaS QA <dl_apppaas_pivot@nhnenter.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.13"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
